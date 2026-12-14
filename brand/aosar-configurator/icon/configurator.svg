@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AOSAR Configurator">
+<title>AOSAR Configurator</title>
+<rect x="8" y="8" width="496" height="496" rx="112" fill="#0A1532"/><g transform="translate(81 64) scale(1.25)"><path fill="#527EFF" d="M110 0H170L186.5 30L160.5 82L140 41L107 107H93.15L62.9 162H115L94.1 200H0Z"/>
+<path fill="#12E8B1" d="M192 40L280 200H215L192 154H78.7L99.05 117H178L166 93Z"/></g><rect x="81" y="374" width="350" height="24" rx="12" fill="#527EFF"/><path fill="#12E8B1" d="M93 374H305V398H93A12 12 0 0 1 93 374Z"/><circle cx="305" cy="386" r="44" fill="#0A1532"/><circle cx="305" cy="386" r="31" fill="white"/>
+</svg>
