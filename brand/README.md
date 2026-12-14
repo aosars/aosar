@@ -54,7 +54,7 @@ full name as separate text.
 
 ## Planned projects
 
-The roadmap lists these names as proposals. The designs are
+The [roadmap](../ROADMAP.md) lists these names as proposals. The designs are
 ready for future use. Project scope and timing remain open.
 
 | Logo | Variant | Files |
