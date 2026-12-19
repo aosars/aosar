@@ -19,6 +19,9 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
+      - name: Check dependency admission
+        run: python3 tools/check_dependencies.py --release
+
       - name: Read the matching release notes
         shell: pwsh
         run: |

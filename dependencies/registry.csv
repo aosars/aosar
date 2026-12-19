@@ -1,0 +1,2 @@
+scope,source,revision,license,evidence,review
+ci,https://github.com/actions/checkout,v7,MIT,https://github.com/actions/checkout/tree/v7,

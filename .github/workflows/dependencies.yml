@@ -1,0 +1,24 @@
+# Copyright 2026 AOSAR
+# SPDX-License-Identifier: Apache-2.0
+name: Dependency admission
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: read
+
+jobs:
+  dependencies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check dependency admission
+        run: python3 tools/check_dependencies.py
+      - name: Exercise review rules
+        run: python3 -B tools/test_dependencies.py
