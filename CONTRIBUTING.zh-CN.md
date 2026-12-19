@@ -8,6 +8,16 @@ AOSAR 自有的代码与文档采用 [Apache-2.0](LICENSE) 许可证。仅提交
 源码、产品专有信息或无权分享的材料。外部操作系统、SDK/MCAL 组件、AUTOSAR
 规范及其他第三方材料仍适用各自的条款，本仓库不会为其重新授权。接受贡献前，应审查来源与许可。
 
+## 第三方依赖
+
+依赖有变化时，按[共享规范](dependencies/README.zh-CN.md)核对许可，
+更新[本仓库登记表](dependencies/registry.csv)。开发工具和主机测试免填评审表。
+固件、对外交付或闭源再授权需引用相应用途的评审结论。
+日常检查由 CI 运行。发布前用 `python tools/check_dependencies.py --release` 核对声明。
+检查器变更时同步使用仓库的副本，运行 `python -B tools/test_dependencies.py`。
+
+可选用 Ruff 格式化 Python 代码。仓库根目录的 `pyproject.toml` 将行宽设为 100 个字符。
+
 ## 提出并评审变更
 
 说明问题、范围及用户影响。设计 BSW 接口或配置前，先核对目标版本的适用条款，明确适用条件、项目裁剪和偏差。

@@ -25,3 +25,5 @@ For breaking changes, describe the old and new behavior and how to migrate. -->
 - [ ] 架构决策、提案和当前能力区分清楚 / Decisions, proposals, and current capabilities are distinct.
 - [ ] 未加入厂商或专有材料，许可状态表述准确 / No vendor/proprietary material; license status
   stated accurately.
+- [ ] 如涉及依赖变更，已核对许可，随产品交付或再授权的组件附评审依据
+  / For dependency changes, check licensing and record review for delivery or sublicensing.

@@ -15,6 +15,19 @@ share. External operating systems, SDK/MCAL components, AUTOSAR specifications,
 and other third-party material retain their own terms; this repository does not
 relicense them. Review provenance and licensing before accepting contributions.
 
+## Third-party dependencies
+
+For dependency changes, follow the [shared policy](dependencies/README.md)
+and update the [local register](dependencies/registry.csv).
+Tools and host tests need no form.
+Reference a rights decision for firmware, delivery or proprietary sublicensing.
+CI runs routine checks. Before release, verify declarations with
+`python tools/check_dependencies.py --release`.
+Sync checker changes to consumers and run `python -B tools/test_dependencies.py`.
+
+Ruff is optional. The root `pyproject.toml` sets a 100-character line length
+for Python formatting.
+
 ## Propose and review changes
 
 Explain the problem, scope and user impact. Before designing a BSW interface
